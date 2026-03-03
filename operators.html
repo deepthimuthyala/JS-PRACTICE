@@ -1,0 +1,47 @@
+ARITHEMETIC : +,-,*,/,%,++,--,//
+ASSIGNMENT : +=,-=,*=,/=,%=,/=
+COMPARISION :==,!=,!==,>,<,>=,<=
+LOGICAL : &&,||,!
+BITWISE : &,!,^,~,<<,>>
+
+<html>
+    <head></head>
+     <body>
+        <h1>OPERATORS</h1>
+        <P id="demo" ></p>
+      <script>
+        let result ="";
+        let a = 10 , b = 20;
+        result +="addition: "+(a+b)+ "<br>";
+        result +="subtraction: "+(a-b)+ "<br>";
+        result +="multiplication: "+(a*b)+ "<br>";
+        //document.getElementById("demo").innerHTML=result;
+        // assignment oeprators
+        let x=5;
+        x +=10; //x=x+10
+        result +="x after +=5:" +(x)+ "<br>";
+         x -=10;
+        result +="x after -=5:" +(x)+ "<br>";
+        //document.getElementById("demo").innerHTML=result; 
+        //comparis on operator
+        let num1=10 , num2=20;
+        result +="num1==num2: " +(num1==num2)+ "<br>";
+        result +="num1>num2: " +(num1>num2)+ "<br>";
+        result +="num1<num2: " +(num1<num2)+ "<br>";
+        result +="num1===num2: " + (num1===num2)+ "<br>";
+        //document.getElementById("demo").innerHTML=result; 
+        // logical operators
+        let p=true , q=false;
+        result +="p&&q: " +(p&&q)+ "<br>";
+        result +="p||q: " +(p||q)+ "<br>";
+        //bitwise operators]
+         let R = 5; // Binary: 0101
+        let S = 3; // Binary: 0011
+         result +="R AND S: " +(R&S)+ "<br>";
+         result +="R OR S: " +(R|S)+ "<br>";
+         result +="R NOT S: " +(~S)+ "<br>";
+        result +="R XOR S: " +(R^S)+ "<br>";
+        document.getElementById("demo").innerHTML= result; 
+      </script>
+     </body>
+</html> 

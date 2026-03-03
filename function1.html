@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Function Examples</title>
+</head>
+<body>
+    <h1>Javascript Function Examples </h1>
+    <h2>Greet User</h2>
+    <label for="name">Enter your name: </label>
+    <input type="text" id="name">
+    <button onclick="greetuser()">Greet</button>
+
+    <br><br>
+
+    <h2>Add Numbers</h2>
+    <label for="num1"> Number 1:</label>
+    <input type="number" id="num1">
+    <label for="num1"> Number 2:</label>
+    <input type="number" id="num2">
+    <button onclick="addNumbers()">Add</button>
+
+     <p id="result"></p>
+<script>
+    function greetuser(){
+        var name = document.getElementById("name").value;
+        if (name)
+        {
+            alert("Hello," + name + "!");
+        }else{
+            alert("please enter your name:")
+        }
+     }
+    //parsInt()= To Convert String to Integer 
+    function addNumbers(){
+        let num1= parseInt(document.getElementById("num1").value);
+        let num2= parseInt(document.getElementById("num2").value);
+        let sum = num1 + num2 ;
+        document.getElementById("result").innerHTML="The Sum is:" +sum;
+    }
+        
+    
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+JavaScript array methods are built-in functions used to manipulate and interact 
+with data collections. They are generally categorized by whether they modify
+the original array (mutating) or return a new one (non-mutating). 
+
+1. Basic Manipulation (Mutating)
+These methods modify the original array directly: 
+push() / pop(): Adds/removes elements at the end.
+unshift() / shift(): Adds/removes elements at the beginning.
+splice(): Adds or removes elements at any index. 
+
+2. Transformation & Iteration (Non-Mutating)
+These methods create new arrays or values from existing data: 
+map(): Transforms each element.
+filter(): Filters elements based on a condition.
+reduce(): Accumulates values into a single result.
+forEach(): Executes a function for each element. 
+
+3. Searching & Logic
+find() / findIndex(): Locates elements based on criteria.
+includes() / indexOf(): Checks for value existence.
+every() / some(): Tests if all/some elements meet a condition. 
+
+4. Reordering & Combining
+sort() / reverse(): Modifies order in place.
+concat(): Combines arrays.
+slice(): Extracts a portion of an array.
+flat(): Flattens nested arrays. 
+
+5. Utility Methods
+Array.isArray(): Checks if a value is an array.
+join(): Converts an array to a string.
+at(): Accesses elements using index. 
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arrays</title>
+</head>
+<body>
+    <h1>ARRAYS IN JAVASCRIPT</h1>
+    <p id="demo"></p>
+    <button onclick="myFunction()">Try it</button>
+<script>
+    let movies =["Court","Colorphoto","Uppena","Loversday"];
+    let size = movies.length;
+    let position = movies.indexOf("Court") + 1
+    let movies1 =["kanchana","ganga","arundhathi","nagavalli"];
+    movies[3];
+    movies=movies.concat(movies1);
+    movies.pop(); //remove last method
+    
+   // This will show everything instead of just the last join()
+    document.getElementById("demo").innerHTML = 
+    "Size: " + size + "<br>" + 
+    "Position: " + position + "<br><br>" + 
+    movies.join("<br>");
+
+
+    function myFunction(){
+        movies.push("fida");
+         document.getElementById("demo").innerHTML= movies;
+
+    }
+
+</script>
+</body>
+</html>

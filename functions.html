@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>functions</title>
+    </head>
+    <body>
+        <h2>FUNCTIONS</h2>
+        <P1 id="demo"></P1>
+        <P1 id="demo1"></P1>
+        <script>
+            function even_odd(n){
+                // ternary operator
+                 return (n%2==0) ?"even":"odd";
+            }
+            let result1 = even_odd(5);
+           // document.getElementById("demo").innerHTML=result1 >;
+
+            function  minor_major(n){
+                if (n > 18)
+                return "major";
+                else
+                return "minor";
+            }
+             let result2 =  minor_major(22);
+             document.getElementById("demo1").innerHTML=`${result2} <br>
+             ${result1}`;
+
+        </script>
+    </body>
+</html>

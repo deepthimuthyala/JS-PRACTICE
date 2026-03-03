@@ -1,0 +1,53 @@
+DATATYPE: A datatypes in JS  defines kind of data a variable can store such as numbers ,text,or objcets.
+2 types of datatypes: PRIMITIVE & NON PRIMITIVE DATA
+1.PRIMITIVE DATA TYPE:
+  Number= let num=1 //keyword
+  Bigiint=1325243635477..//large number
+  string="text"
+  Boolean=true/false
+  Null= let X=null;
+  undefined let x;
+
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATATYPES</title>
+  </head>
+  <body>
+    <h1> DATATYPES IN JAVASCRIPT</h1>
+    <div id ="output"></div>
+    <script>
+        let number=123;  //number
+        let name="deepthi"; //string
+        let isActive=true;  //boolean 
+        let unknown= null;  //null
+        let notDefined;      //undefined
+
+        //Object datatype
+        let person =
+        {
+            personname :"chandan",
+            age :30
+        };
+
+        //Arrays (which is a type of object )
+        let colors=["red","blue","green"]; 
+
+        //displaying output in the HTML div
+        let output= document.getElementById("output");
+    
+        output.innerHTML =`
+        <p>Number: ${number} </p> 
+        <p>string: ${name} </p> 
+        <p>Boolean: ${isActive} </p>  
+        <p>Null: ${unknown} </p> 
+        <p>Notdefined: ${notDefined} </p>  
+        <p>Object: ${person.personname} </p>
+        <p>Array: ${colors[1]} </p>
+        `;
+    
+    </script>
+  </body>
+  </html>
